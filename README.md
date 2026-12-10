@@ -29,7 +29,7 @@ Sistema de gerenciamento de farmácia e loja online desenvolvido em Java (arquit
     - *Pedidos Online & Reposição:* listagem das vendas registradas e monitoramento automático de produtos ativos com estoque zerado, com atalho direto para reposição.
     - *Histórico:* consulta filtrável de todas as vendas concluídas por cliente ou item.
 
-Brendon Teske
-Manuela Rosin
-Nicoly Benvenutti Bourdot
-Wander Luiz Mauro de Souza
+- Brendon Teske
+- Manuela Rosin
+- Nicoly Benvenutti Bourdot
+- Wander Luiz Mauro de Souza
