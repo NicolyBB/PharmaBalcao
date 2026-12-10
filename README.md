@@ -28,3 +28,8 @@ Sistema de gerenciamento de farmácia e loja online desenvolvido em Java (arquit
     - *Check-in / Check-out:* busca de clientes por CPF ou nome, visualização e edição do carrinho ativo do cliente no balcão e finalização presencial com baixa de estoque e registro de venda.
     - *Pedidos Online & Reposição:* listagem das vendas registradas e monitoramento automático de produtos ativos com estoque zerado, com atalho direto para reposição.
     - *Histórico:* consulta filtrável de todas as vendas concluídas por cliente ou item.
+
+Brendon Teske
+Manuela Rosin
+Nicoly Benvenutti Bourdot
+Wander Luiz Mauro de Souza
