@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PharmaBalcão</title>
+  <style>
+    html, body, iframe { margin: 0; padding: 0; width: 100%; height: 100%; border: 0; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="app-frame" src="index.html" title="PharmaBalcão"></iframe>
+  <script>
+    const frame = document.getElementById("app-frame");
+    window.addEventListener("message", async (evento) => {
+      const msg = evento.data;
+      if (!msg || msg.tipo !== "pharma-requisicao" || !msg.payload) return;
+      const { id, operacao, argumentos } = msg.payload;
+      try {
+        const resp = await fetch("/api/local", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ operacao, argumentos })
+        });
+        const resposta = await resp.json();
+        frame.contentWindow.postMessage({ tipo: "pharma-resposta", id, resposta }, "*");
+      } catch (e) {
+        frame.contentWindow.postMessage({
+          tipo: "pharma-resposta",
+          id,
+          resposta: { ok: false, erro: "Falha ao comunicar com o servidor Java." }
+        }, "*");
+      }
+    });
+  </script>
+</body>
+</html>

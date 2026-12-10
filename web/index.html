@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'">
+<title>PharmaBalcão</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="cabecalho"><div class="limite barra"><button class="marca" data-acao="inicio"><span class="simbolo" aria-hidden="true"><svg class="cruz-marca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" focusable="false"><path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5z"/></svg></span><span><strong>PharmaBalcão</strong><small id="submarca">Sua farmácia de confiança</small></span></button><div id="acoes"></div></div></header>
+<main id="pagina"></main>
+<dialog id="modal"><div id="modal-conteudo"></div></dialog>
+<div class="sr" id="anuncio" aria-live="polite"></div>
+</body>
+</html>
